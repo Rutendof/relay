@@ -1,0 +1,13 @@
+{
+  "train_parcels": 161168,
+  "test_parcels": 42244,
+  "test_from": "25 Sep",
+  "target_minutes": 360,
+  "mae_model": 92.8,
+  "mae_baseline": 121.7,
+  "late_auc": 0.815,
+  "late_brier": 0.124,
+  "late_brier_baseline": 0.168,
+  "late_rate": 0.213,
+  "range_coverage": 0.779
+}
