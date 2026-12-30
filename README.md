@@ -7,7 +7,7 @@
 Relay replays a real day of last-mile delivery. Each parcel gets an arrival range and a chance of
 missing a 6-hour target, and the riskiest rise to a watch list while there is still time to act.
 
-**Status: in progress.** Prediction and the replay are built. Rider reassignment and "What if?" are not.
+**[Live demo](https://web-rho-brown-18.vercel.app)** · **Status: in progress.** Prediction and the replay are built. Rider reassignment and "What if?" are not.
 
 ## Results
 
